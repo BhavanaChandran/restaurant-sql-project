@@ -25,3 +25,5 @@ A full SQL project demonstrating real-world database design and development.
 
 ## Setup
 1. Run restaurant_db.sql in your MySQL client
+## ERD Diagram
+![ERD](restaurant_erd.png)
